@@ -11,7 +11,7 @@ public class AboutActivity extends AppCompatActivity {
 
     // Replace this with your actual GitHub repository URL
     private static final String WEBSITE_URL =
-            "https://github.com/your-username/WattWise";
+            "https://github.com/aleyahmars/WattWise";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
