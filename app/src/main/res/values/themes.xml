@@ -1,0 +1,30 @@
+<resources>
+
+    <style name="Base.Theme.WattWise"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Primary Colours -->
+        <item name="colorPrimary">@color/midnight_navy</item>
+        <item name="colorOnPrimary">@color/text_white</item>
+
+        <!-- Secondary Colours -->
+        <item name="colorSecondary">@color/electric_teal</item>
+        <item name="colorOnSecondary">@color/midnight_navy</item>
+
+        <!-- System Bar -->
+        <item name="android:statusBarColor">@color/midnight_navy</item>
+        <item name="android:navigationBarColor">@color/cloud_white</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- App Background -->
+        <item name="android:windowBackground">@color/cloud_white</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:forceDarkAllowed">false</item>
+
+    </style>
+
+    <style name="Theme.WattWise"
+        parent="Base.Theme.WattWise" />
+
+</resources>

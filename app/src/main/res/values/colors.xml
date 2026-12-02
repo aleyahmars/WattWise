@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="midnight_navy">#39243B</color>
+    <color name="electric_teal">#C77D9A</color>
+    <color name="neon_lime">#D6B5E8</color>
+    <color name="soft_lavender">#F2B8C6</color>
+    <color name="coral">#D98DA8</color>
+
+    <color name="cloud_white">#FCEEF2</color>
+    <color name="pure_white">#FFFFFF</color>
+    <color name="light_teal">#F9DDE5</color>
+    <color name="light_navy">#F3E3EC</color>
+    <color name="page_background">#FCEEF2</color>
+
+    <color name="text_primary">#39243B</color>
+    <color name="text_secondary">#856D7B</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <color name="header_subtitle">#F2B8C6</color>
+    <color name="tip_heading">#9B5875</color>
+    <color name="tip_text">#765568</color>
+
+    <color name="success">#6F8C72</color>
+    <color name="error">#C65D6D</color>
+    <color name="warning">#D99A58</color>
+
+    <color name="divider">#EAD9E0</color>
+    <color name="navigation_background">#FFF9FA</color>
+
+</resources>

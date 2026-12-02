@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">WattWise</string>
+    <string name="app_tagline">Power smarter. Save better.</string>
+    <string name="welcome_message">Welcome to WattWise</string>
+    <string name="home_title">Electricity Calculator</string>
+    <string name="history_title">Bill History</string>
+    <string name="about_title">About WattWise</string>
+    <string name="calculate_button">Calculate My Bill</string>
+    <string name="app_description">Your smart companion for estimating monthly electricity bills.</string>
+
+
+    <string-array name="months">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+</resources>
